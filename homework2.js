@@ -1,5 +1,5 @@
 //Nombre y Apellido:
-//Curso: 
+//Curso: 6c
 //Grupo
 //Taller de Programacion III
 //Departamento de Informatica - EESTn°1 - Raul Scalabrini Ortiz
