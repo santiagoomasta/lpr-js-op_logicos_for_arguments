@@ -29,8 +29,6 @@ function saludo(idioma) {
   // Si "idioma" es "ingles", devuelve "Hello!"
   // Si "idioma" no es ninguno de los anteiores o es `undefined` devuelve "Hola!"
   // Tu código:
-
-function saludo(idioma) {
   if (idioma === "aleman") {
     return "Guten Tag!";
   }
@@ -43,29 +41,25 @@ function saludo(idioma) {
   return "Hola!";
 }
 
-}
+
+
 
 function esDiezOCinco(numero) {
   // Devuelve "true" si "numero" es 10 o 5
   // De lo contrario, devuelve "false"
   // Tu código:
-
-  function esDiezOCinco(numero) {
   return numero === 10 || numero === 5;
 }
 
-}
 
 function estaEnRango(numero) {
   // Devuelve "true" si "numero" es menor que 50 y mayor que 20
   // De lo contrario, devuelve "false"
   // Tu código:
-
-  function estaEnRango(numero) {
   return numero < 50 && numero > 20;
 }
 
-}
+
 
 function esEntero(numero) {
   // Devuelve "true" si "numero" es un entero (int/integer)
@@ -75,20 +69,16 @@ function esEntero(numero) {
   // De lo contrario, devuelve "false"
   // Pista: Puedes resolver esto usando `Math.floor`
   // Tu código:
-
-  function esEntero(numero) {
   return Math.floor(numero) === numero;
 }
 
-}
+
 
 function fizzBuzz(numero) {
   // Si "numero" es divisible entre 3, devuelve "fizz"
   // Si "numero" es divisible entre 5, devuelve "buzz"
   // Si "numero" es divisible entre 3 y 5 (ambos), devuelve "fizzbuzz"
   // De lo contrario, devuelve el numero
-
-function fizzBuzz(numero) {
   if (numero % 3 === 0 && numero % 5 === 0) {
     return "fizzbuzz";
   }
@@ -101,7 +91,7 @@ function fizzBuzz(numero) {
   return numero;
 }
 
-}
+
 
 
 
@@ -112,8 +102,6 @@ function esPrimo(numero) {
   // Pista: un número primo solo es divisible por sí mismo y por 1
   // Pista 2: Puedes resolverlo usando un bucle `for`
   // Nota: Los números 0 y 1 NO son considerados números primos
-
-function esPrimo(numero) {
   if (numero < 2) {
     return false;
   }
@@ -124,9 +112,6 @@ function esPrimo(numero) {
   }
   return true;
 }
-
-}
-
 
 
 // No modificar nada debajo de esta línea
