@@ -76,6 +76,10 @@ function esEntero(numero) {
   // Pista: Puedes resolver esto usando `Math.floor`
   // Tu código:
 
+  function esEntero(numero) {
+  return Math.floor(numero) === numero;
+}
+
 }
 
 function fizzBuzz(numero) {
