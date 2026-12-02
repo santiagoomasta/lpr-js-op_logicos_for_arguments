@@ -30,8 +30,19 @@ function saludo(idioma) {
   // Si "idioma" no es ninguno de los anteiores o es `undefined` devuelve "Hola!"
   // Tu código:
 
+function saludo(idioma) {
+  if (idioma === "aleman") {
+    return "Guten Tag!";
+  }
+  if (idioma === "mandarin") {
+    return "Ni Hao!";
+  }
+  if (idioma === "ingles") {
+    return "Hello!";
+  }
+  return "Hola!";
+}
 
-  
 }
 
 function esDiezOCinco(numero) {
