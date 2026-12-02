@@ -50,6 +50,10 @@ function esDiezOCinco(numero) {
   // De lo contrario, devuelve "false"
   // Tu código:
 
+  function esDiezOCinco(numero) {
+  return numero === 10 || numero === 5;
+}
+
 }
 
 function estaEnRango(numero) {
