@@ -1,6 +1,6 @@
-//Nombre y Apellido:
-//Curso: 6c
-//Grupo
+//Nombre y Apellido:omasta santiago
+//Curso: 6to c
+//Grupo: 606
 //Taller de Programacion III
 //Departamento de Informatica - EESTn°1 - Raul Scalabrini Ortiz
 
@@ -14,6 +14,12 @@ function obtenerMayor(x, y) {
   // Si son iguales, devuelve cualquiera de los dos
   // Tu código:
 
+   if (x > y) {
+    return x;
+  } else {
+    return y;
+  }
+
 }
 
 function saludo(idioma) {
@@ -24,6 +30,8 @@ function saludo(idioma) {
   // Si "idioma" no es ninguno de los anteiores o es `undefined` devuelve "Hola!"
   // Tu código:
 
+
+  
 }
 
 function esDiezOCinco(numero) {
